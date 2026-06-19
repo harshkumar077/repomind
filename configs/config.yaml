@@ -1,0 +1,8 @@
+embedding:
+  model: nomic
+
+retrieval:
+  top_k: 5
+
+generator:
+  model: qwen3:4b
